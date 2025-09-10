@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Transaction, MonthlyData } from '../types';
 import { startOfMonth, endOfMonth, isWithinInterval } from 'date-fns';
 
-const API_URL = 'http://localhost:5000/api/finanzas';
+const API_URL = 'https://finanzasprojectbackend.onrender.com/api/finanzas';
 
 export const useFinanceData = () => {
   const [transactions, setTransactions] = useState<Transaction[]>([]);
