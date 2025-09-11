@@ -81,9 +81,8 @@ export const useFinanceData = () => {
       .reduce((sum, t) => sum + t.amount, 0);
 
     const savingsTransactions = transactions.filter(t => t.type === 'savings');
-    const totalSavings = savingsTransactions.reduce((sum, t) => {
-      return t.action === 'deposit' ? sum + t.amount : sum - t.amount;
-    }, 0);
+    const totalSavings = savingsTransactions.reduce((sum, t) => sum + t.amount, 0);
+    
 
     return {
       totalIncome,
