@@ -23,7 +23,7 @@ function App() {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-gray-900">FinanceManager</h1>
-                <p className="text-sm text-gray-500">Gestiona tus finanzas personales</p>
+                <p className="text-sm text-gray-500">Steven Erazo</p>
               </div>
             </div>
           </div>
