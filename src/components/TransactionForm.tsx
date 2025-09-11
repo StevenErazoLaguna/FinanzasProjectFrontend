@@ -52,11 +52,6 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({ onSubmit }) =>
       source: activeTab === 'income' ? source : undefined,
       action: activeTab === 'savings' ? action : undefined
     });
-
-    // Reset form
-    setAmount('');
-    setCategory('');
-    setSource('');
   };
 
   const tabs = [
