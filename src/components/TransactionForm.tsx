@@ -44,7 +44,11 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({ onSubmit }) =>
     onSubmit({
       type: activeTab,
       amount: parseFloat(amount),
-      category: category || (activeTab === 'income' ? 'Otros' : 'Otros'),
+      category: activeTab === "expense"
+        ? category || 'Otros'
+        : activeTab === "income"
+          ? source || 'Otros'
+          : 'Ahorros',
       source: activeTab === 'income' ? source : undefined,
       action: activeTab === 'savings' ? action : undefined
     });
